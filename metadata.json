@@ -1,0 +1,8 @@
+{
+  "name": "Raka Pratama — Portofolio AI Video Creator",
+  "description": "Portofolio resmi Raka Pratama, AI Video Creator & Visual Storyteller profesional untuk produksi video sinematik, iklan komersial, dan visualisasi produk berbasis AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

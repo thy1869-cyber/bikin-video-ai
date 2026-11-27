@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-950: #071321;
+  --color-navy-900: #0B1A2A;
+  --color-navy-800: #101F30;
+  --color-navy-border: #233449;
+  --color-electric-500: #087FEA;
+  --color-electric-400: #1595FF;
+  --color-ink-primary: #F5F7FA;
+  --color-ink-secondary: #AAB6C5;
+}
+
+@layer base {
+  html {
+    background-color: #071321;
+    color: #F5F7FA;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #071321;
+    color: #F5F7FA;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}
+
+/* Seamless editorial portrait edge integration over cinematic hero backdrop */
+.portrait-hero-mask {
+  -webkit-mask-image: radial-gradient(
+    ellipse 76% 86% at 52% 45%,
+    #000 58%,
+    rgba(0, 0, 0, 0.72) 76%,
+    transparent 98%
+  );
+  mask-image: radial-gradient(
+    ellipse 76% 86% at 52% 45%,
+    #000 58%,
+    rgba(0, 0, 0, 0.72) 76%,
+    transparent 98%
+  );
+}
+
+/* Custom slim dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #071321;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #233449;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #087FEA;
+}
